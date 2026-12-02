@@ -1,0 +1,9 @@
+Package: com.example.hellotweak
+Name: HelloTweak
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: Tweak mau toi gian de hoc Theos
+Maintainer: you
+Author: you
+Section: Tweaks
+Depends: mobilesubstrate
